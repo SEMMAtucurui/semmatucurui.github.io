@@ -6,4 +6,15 @@
         "sha256_cert_fingerprints":
         ["09:FF:01:5D:77:01:CD:86:F7:45:6E:27:BB:2C:2A:62:EA:7D:63:A0:EA:18:29:70:3D:86:41:FC:99:1C:C0:95"]
     }
+},
+    {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.semmatucurui.twa",
+    "sha256_cert_fingerprints": [
+      "90:C0:3C:16:EC:83:FA:74:8E:D5:1D:B2:FA:C3:00:B1:3B:DF:E4:A5:62:F8:A2:9E:91:5D:D0:93:DF:AB:9F:A9"
+    ]
+  }
 }]
+
